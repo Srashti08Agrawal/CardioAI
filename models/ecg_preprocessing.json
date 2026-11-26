@@ -1,0 +1,7 @@
+{
+    "mean": -0.32558125,
+    "std": 0.5032596,
+    "window_samples": 180,
+    "sampling_frequency": 360,
+    "channel": "MLII"
+}

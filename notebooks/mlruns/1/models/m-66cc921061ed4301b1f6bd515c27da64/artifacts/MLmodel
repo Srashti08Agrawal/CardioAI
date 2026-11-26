@@ -1,0 +1,23 @@
+artifact_path: file:///c:/Users/Pranjal Dubey/Downloads/CardioAI/notebooks/mlruns/1/models/m-66cc921061ed4301b1f6bd515c27da64/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+    skops_trusted_types: null
+mlflow_version: 3.17.2
+model_id: m-66cc921061ed4301b1f6bd515c27da64
+model_size_bytes: 743824
+model_uuid: m-66cc921061ed4301b1f6bd515c27da64
+prompts: null
+run_id: 50673894b26e4bee8d61939e8be8051b
+utc_time_created: '2026-11-03 05:45:00.007342'
